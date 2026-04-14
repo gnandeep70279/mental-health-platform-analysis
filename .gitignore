@@ -1,0 +1,17 @@
+# Data files (confidential)
+*.xlsx
+*.csv
+*.xls
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.env
+
+# OS
+.DS_Store
+Thumbs.db
